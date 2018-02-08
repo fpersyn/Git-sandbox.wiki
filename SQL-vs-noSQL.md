@@ -29,5 +29,6 @@ Avoid when: need speed, need simple set up, replication (master/slave database)
 ## NoSQL
 lorem ipsum
 
-## Footnotes
-Notes based on [digital ocean community post](https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems).
+## Sources
+[Digital ocean - sqlite vs mysql vs postgresql](https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems), 
+[Github - Objects in PostgreSQL](https://stackoverflow.com/questions/4700036/objects-in-postgresql),
