@@ -26,6 +26,7 @@ Use cases: need for data reliability/integrity, complex/custom procedures, integ
 Avoid when: need speed, need simple set up, replication (master/slave database)
 
 #### Objective example
+SQL
 ```
 SELECT
   author.id,
@@ -39,6 +40,8 @@ GROUP BY
   author.id;
 ```
 
+Output
+```
 | id |   name   |                  posts                 |
 +----+----------+----------------------------------------+
 |  1 | John Doe | {"(1,'first post')","(2,'new post')"}  |
@@ -52,7 +55,7 @@ GROUP BY
 +----+----------+----------------------------------------+
 |  2 | Edgar    | {"(3,'Hello world')"}                  |
 +----+----------+----------------------------------------+
-
+```
 
 ## NoSQL
 lorem ipsum
