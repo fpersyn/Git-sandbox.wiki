@@ -20,12 +20,14 @@ Avoid when: need to be fully SQL compliant, need advanced features (e.g. full-te
 
 ### PostgreSQL
 
-(+) Extensible (e.g. user defined functions/data types,  stored procedures, etc.), objective (see example), inheritance
+(+) Extensible (e.g. user defined functions/data types,  stored procedures, etc.), objective (see example below), inheritance
 (-) Performance for read-heavy ops
 Use cases: need for data reliability/integrity, complex/custom procedures, integration, complex designs
 Avoid when: need speed, need simple set up, replication (master/slave database)
 
 #### Objective example
+Demonstration of the power of Postgres' powerful object-relational model.
+
 SQL
 ```
 SELECT
