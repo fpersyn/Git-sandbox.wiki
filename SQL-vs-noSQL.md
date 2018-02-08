@@ -1,4 +1,8 @@
 ## SQL
+Relational Database Systems (RDBS) implement the relational model, which provides structure for the data being dealt with. The model shapes whatever information to be stored by defining them as related entities with attributes across tables (i.e. schemas). With tables, each column (e.g. attribute) holds a different type (e.g. data type) of information. RDBS work with and through setting constraints to validate writes and updates to the database.
+
+Each record in the database, uniquely identified with keys, translates to a row that belongs to a table, with each row's series of attributes being represented as the columns of a table -- all related together, as defined within the relational model.
+
 
 ### SQLite
 
