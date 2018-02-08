@@ -20,10 +20,36 @@ Avoid when: need to be fully SQL compliant, need advanced features (e.g. full-te
 
 ### PostgreSQL
 
-(+) Extensible (e.g. user defined functions/data types,  stored procedures, etc.), objective
+(+) Extensible (e.g. user defined functions/data types,  stored procedures, etc.), objective (see example), inheritance
 (-) Performance for read-heavy ops
 Use cases: need for data reliability/integrity, complex/custom procedures, integration, complex designs
 Avoid when: need speed, need simple set up, replication (master/slave database)
+
+#### Objective example
+`SELECT `
+  `author.id, `
+  `author.name,`
+  `array_agg(post) AS posts`
+`FROM `
+  `author `
+    `LEFT JOIN post ON `
+        `author.id = post.author_id `
+`GROUP BY `
+  `author.id;`
+
+| id |   name   |                  posts                 |
++----+----------+----------------------------------------+
+|  1 | John Doe | {"(1,'first post')","(2,'new post')"}  |
++----+----------+----------------------------------------+
+|  2 | Edgar    | {"(3,'Hello world')"}                  |
++----+----------+----------------------------------------+
+
+| id |   name   |                  posts                 |
++----+----------+----------------------------------------+
+|  1 | John Doe | {"(1,'first post')","(2,'new post')"}  |
++----+----------+----------------------------------------+
+|  2 | Edgar    | {"(3,'Hello world')"}                  |
++----+----------+----------------------------------------+
 
 
 ## NoSQL
