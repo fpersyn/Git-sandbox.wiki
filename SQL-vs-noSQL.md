@@ -26,7 +26,8 @@ Use cases: need for data reliability/integrity, complex/custom procedures, integ
 Avoid when: need speed, need simple set up, replication (master/slave database)
 
 #### Objective example
-```SELECT
+```
+SELECT
   author.id,
   author.name,
   array_agg(post) AS posts
@@ -35,7 +36,8 @@ FROM
     LEFT JOIN post ON
         author.id = post.author_id
 GROUP BY
-  author.id;```
+  author.id;
+```
 
 | id |   name   |                  posts                 |
 +----+----------+----------------------------------------+
