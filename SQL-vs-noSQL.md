@@ -3,10 +3,10 @@ Notes based on [digital ocean community post](https://www.digitalocean.com/commu
 
 ## SQLite
 
-+ File based = no need for a server, standards-aware
-- no user management, lacks performance tinkering
-* When to use: embedded applications (single-user apps, mobile apps or games), disk access replacement, development and testing
-* When NOT to use: multi-user apps, high write volumes
+(+) File based = no need for a server, standards-aware
+(-) no user management, lacks performance tinkering
+Use cases: embedded applications (single-user apps, mobile apps or games), disk access replacement, development and testing
+Avoid when: multi-user apps, high write volumes
 
 ## MySQL
 
