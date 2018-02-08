@@ -26,16 +26,16 @@ Use cases: need for data reliability/integrity, complex/custom procedures, integ
 Avoid when: need speed, need simple set up, replication (master/slave database)
 
 #### Objective example
-`SELECT `
-  `author.id, `
-  `author.name,`
-  `array_agg(post) AS posts`
-`FROM `
-  `author `
-    `LEFT JOIN post ON `
-        `author.id = post.author_id `
-`GROUP BY `
-  `author.id;`
+```SELECT
+  author.id,
+  author.name,
+  array_agg(post) AS posts
+FROM
+  author
+    LEFT JOIN post ON
+        author.id = post.author_id
+GROUP BY
+  author.id;```
 
 | id |   name   |                  posts                 |
 +----+----------+----------------------------------------+
