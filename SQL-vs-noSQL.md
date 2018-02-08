@@ -26,7 +26,7 @@ Use cases: need for data reliability/integrity, complex/custom procedures, integ
 Avoid when: need speed, need simple set up, replication (master/slave database)
 
 #### Objective example
-Demonstration of the power of Postgres' powerful object-relational model.
+Demonstration of the power of Postgres' powerful object-relational model. Postgres plays well with arrays/object/JSON which aren't supported in SQLite and MySQL.
 
 SQL
 ```
